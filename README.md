@@ -1,5 +1,7 @@
 # candle-roformer
 
+[Документация на русском](docs/ru/README.md) · [Архитектура и пайплайн исполнения](docs/ru/architecture.md)
+
 Offline vocal/instrumental separation in Rust on top of [Candle](https://github.com/huggingface/candle).
 No Python at runtime, no hidden model downloads.
 
